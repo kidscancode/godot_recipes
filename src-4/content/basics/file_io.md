@@ -14,7 +14,7 @@ You need to save and load local data between game sessions.
 Godot's file I/O (input/output) system is based around the `FileAccess` object. You open a file by calling `open()`.
 
 ```gdscript
-var file = FileAccess.open("user://myfile.name", File.READ)
+var file = FileAccess.open("user://myfile.name", FileAccess.READ)
 ```
 
 {{% notice warning %}}
